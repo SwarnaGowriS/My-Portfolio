@@ -4,7 +4,7 @@ import { FiCalendar, FiMapPin } from 'react-icons/fi';
 const Experience = () => {
   const experiences = [
       {
-      title: "Associate Trainee",
+      title: "Cloud Engineer",
       company: "CloudJournee",
       location: "Bengaluru, India",
       period: "Nov 2025 - Present",
