@@ -50,7 +50,7 @@ const About = () => {
             </div>
             
             <h3 className="text-2xl md:text-3xl font-bold mb-6 gradient-text">
-              Frontend Developer & UI/UX Enthusiast
+              Cloud Engineer & Ai Engineer
             </h3>
             
             <p className="text-gray-700 dark:text-gray-300 mb-4">
